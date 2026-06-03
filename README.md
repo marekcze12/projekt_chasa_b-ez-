@@ -12,7 +12,7 @@
 
 ## 📸 Náhled (Screenshots)
 
-![Hero Section](chasa-hero.png)
+![Hero Section](chasa.png)
 *Úvodní sekce s moderním "Broken Grid" layoutem a fotografií chasy.*
 
 ---
